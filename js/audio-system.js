@@ -15,7 +15,7 @@ const playlist = [
   {
     id:        'song1',
     title:     'Love Me i Like You',
-    artist:    'Little Mix',
+    artist:    'Daniel Caesar',
     file:      'music/song1.mp3',
     cover:     'assets/music-cover/song1.jpeg',
     startTime: 0,       // seconds — where playback begins
